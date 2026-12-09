@@ -1,0 +1,19 @@
+title,ingredients,minutes,vegetarian,steps
+Tomato Omelette,egg;tomato;onion;cheese;oil;salt,15,True,Sauté onion and tomato. Pour beaten eggs. Add cheese and fold.
+Creamy Mushroom Pasta,pasta;mushroom;garlic;milk;cheese;oil;salt,25,True,Boil pasta. Fry mushrooms and garlic. Add milk and cheese. Toss with pasta.
+Chicken Rice Bowl,chicken;rice;carrot;onion;garlic;oil;salt;pepper,35,False,Cook rice. Sear chicken with onion and garlic. Add carrot. Serve over rice.
+Veggie Stir-Fry,broccoli;carrot;bell pepper;garlic;tofu;oil;salt,20,True,Fry tofu until golden. Add vegetables and garlic. Stir-fry 5 min.
+Greek Salad,tomato;cucumber;olives;onion;cheese;oil;salt,10,True,Chop everything. Add olives and cheese. Dress with oil and salt.
+Spanish Tortilla,egg;potato;onion;oil;salt,30,True,Fry sliced potato and onion. Mix with beaten eggs. Cook both sides in a pan.
+Tomato Soup,tomato;onion;garlic;carrot;water;oil;salt,30,True,Sauté onion and garlic. Add tomato and carrot with water. Simmer and blend.
+Chickpea Curry,chickpeas;tomato;onion;garlic;spinach;oil;salt,30,True,Fry onion and garlic. Add tomato and chickpeas. Simmer then stir in spinach.
+Lemon Garlic Fish,fish;lemon;garlic;potato;oil;salt;pepper,30,False,Roast potatoes. Add fish with garlic and lemon. Bake 15 min.
+Avocado Toast,bread;avocado;egg;lemon;salt;pepper,10,True,Toast bread. Mash avocado with lemon. Top with a fried egg.
+Beef and Bean Chili,beef;beans;tomato;onion;garlic;corn;oil;salt,45,False,Brown beef with onion and garlic. Add tomato and beans. Simmer 30 min.
+Zucchini Fritters,zucchini;egg;cheese;flour;oil;salt,25,True,Grate zucchini and squeeze dry. Mix with egg, cheese and flour. Pan-fry.
+Roasted Cauliflower Rice,cauliflower;rice;onion;garlic;oil;salt,35,True,Roast cauliflower. Cook rice. Combine with sautéed onion and garlic.
+Eggplant Parmesan Bake,eggplant;tomato;cheese;garlic;oil;salt,40,True,Slice and roast eggplant. Layer with tomato sauce and cheese. Bake.
+Banana Yogurt Bowl,banana;yogurt;apple;orange,5,True,Slice fruit. Top yogurt. Enjoy.
+Spinach Potato Mash,potato;spinach;butter;milk;salt;pepper,30,True,Boil potato. Mash with butter and milk. Fold in wilted spinach.
+Chicken Caesar-Style Salad,chicken;lettuce;bread;cheese;lemon;oil;salt,25,False,Grill chicken. Toast bread cubes. Toss with lettuce and cheese and lemon dressing.
+Corn and Pepper Rice,corn;bell pepper;rice;onion;oil;salt,25,True,Cook rice. Sauté onion pepper and corn. Mix together.
