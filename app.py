@@ -28,10 +28,21 @@ def load_clip():
     return pipeline("zero-shot-image-classification", model=CLIP_MODEL)
 
 
+from pathlib import Path
+
 @st.cache_data
 def load_recipes(path="recipes.csv"):
+    csv_path = next(
+        (p for p in [Path(path), Path("recipes.csv"), Path("data/recipes.csv")] if p.exists()),
+        None,
+    )
+    if csv_path is None:
+        raise FileNotFoundError(
+            f"Could not find recipes.csv. Files in repo root: {[p.name for p in Path('.').iterdir()]}"
+        )
+
     df = pd.read_csv(
-        path,
+        csv_path,
         sep=None,
         engine="python",
         on_bad_lines="skip",
