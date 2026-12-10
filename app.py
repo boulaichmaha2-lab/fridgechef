@@ -29,10 +29,15 @@ def load_clip():
 
 
 @st.cache_data
-def load_recipes(path="data/recipes.csv"):
-    df = pd.read_csv(path)
-    df["ingredient_set"] = df["ingredients"].apply(
-        lambda s: {i.strip().lower() for i in s.split(";")} - STAPLES
+def load_recipes(path="recipes.csv"):
+    df = pd.read_csv(
+        path,
+        sep=None,
+        engine="python",
+        on_bad_lines="skip",
+    )
+    df["ingredient_set"] = df["ingredients"].fillna("").apply(
+        lambda s: {i.strip().lower() for i in str(s).split(";")} - STAPLES
     )
     return df
 
